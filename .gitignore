@@ -1,0 +1,11 @@
+# Local working data: never commit real program data, findings or evidence
+evidence/
+findings/
+scope-card/*
+!scope-card/_template.md
+programs.md
+*.har
+*.pcap
+*.mp4
+.env
+*.env
